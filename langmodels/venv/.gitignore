@@ -1,0 +1,61 @@
+# --- Secrets & Config (CRITICAL) ---
+.env
+*.env
+.env.local
+config.py
+secrets.json
+
+# --- Python Virtual Environment ---
+# This is why your file structure looks so messy right now
+venv/
+env/
+.venv/
+Scripts/
+Lib/
+share/
+pyvenv.cfg
+
+# --- Python Artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- AI/ML Specific ---
+# Keeps your repo light by ignoring heavy model files or datasets
+models/*.bin
+models/*.pth
+models/*.onnx
+models/*.weights
+dataset/
+data/*.csv
+data/*.jsonl
+.cache/
+huggingface/
+
+# --- IDE & Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# --- Logs ---
+*.log
+logs/
