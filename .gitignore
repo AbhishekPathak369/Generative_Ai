@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Distribution
+*.dist-info/
+
+# Logs
+*.log
